@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="EL ALAOUI — اكتشف مجموعتنا من العطور الراقية. اطلب عطرك بسهولة عبر واتساب مع التوصيل داخل المغرب.">
+<title>EL ALAOUI | عطور راقية</title>
+<style>
+:root{--bg:#090909;--panel:#121212;--panel2:#191919;--gold:#c9a45c;--gold2:#e8cc8c;--text:#f7f3ea;--muted:#aaa397;--line:#30291d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+.topbar{background:#c9a45c;color:#111;text-align:center;padding:7px 12px;font-size:12px;font-weight:bold}
+header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:3px;color:var(--gold2);font-weight:bold;white-space:nowrap}
+.brand small{display:block;font:9px Tahoma;letter-spacing:4px;color:#aaa;text-align:center;margin-top:-4px}
+nav{display:flex;gap:25px;font-size:13px;color:#ddd}nav a:hover{color:var(--gold)}
+.cart-btn,.btn{border:1px solid var(--gold);background:var(--gold);color:#111;padding:10px 17px;border-radius:3px;font-weight:bold;cursor:pointer}
+.cart-btn{background:transparent;color:var(--gold);white-space:nowrap}
+.hero{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;max-width:1180px;margin:auto;padding:65px 22px;gap:35px}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-family:Georgia,serif;font-size:clamp(43px,6vw,76px);line-height:1.12;margin:18px 0;color:#f8f1e4;direction:ltr;text-align:right}
+h1 span{color:var(--gold)}
+.hero p{color:#bcb5a9;max-width:480px;font-size:16px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn-outline{border:1px solid #78613b;color:var(--gold2);padding:10px 18px;border-radius:3px}
+.hero-art{height:430px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#5a421d 0,#241b0d 28%,#111 63%,#090909 78%);border:1px solid #302719}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(201,164,92,.25);border-radius:50%;width:310px;height:310px}
+.hero-art:after{width:390px;height:390px}
+.bottle{position:relative;z-index:2;width:150px;height:230px;border:2px solid #b8944d;border-radius:18px 18px 27px 27px;background:linear-gradient(90deg,#17130c,#4b3719 45%,#17130c);box-shadow:0 25px 60px #000, inset 0 0 30px #b48b3d55;display:flex;align-items:center;justify-content:center}
+.bottle:before{content:"";position:absolute;top:-45px;width:58px;height:48px;border:2px solid #b8944d;background:linear-gradient(90deg,#16120c,#8a682e,#17130c);border-radius:5px 5px 0 0}
+.bottle:after{content:"";position:absolute;top:-56px;width:42px;height:12px;background:#b8944d;border-radius:3px}
+.bottle-label{border-top:1px solid #c9a45c;border-bottom:1px solid #c9a45c;padding:12px 8px;text-align:center;color:#e8cc8c;font: bold 13px Georgia;letter-spacing:2px;direction:ltr}
+.hero-caption{position:absolute;bottom:23px;color:#c9a45c;font-size:10px;letter-spacing:5px;direction:ltr}
+.section{max-width:1180px;margin:auto;padding:55px 22px}
+.section-head{text-align:center;margin-bottom:28px}
+.section-head .eyebrow{letter-spacing:2px}
+h2{font-family:Georgia,serif;font-size:34px;margin:8px 0;color:#f4ead6}
+.section-head p{color:var(--muted);font-size:13px}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:25px 0}
+.filter{background:transparent;border:1px solid #50432d;color:#d7c8aa;padding:8px 16px;border-radius:30px;cursor:pointer;font-size:12px}
+.filter.active,.filter:hover{background:var(--gold);color:#111;border-color:var(--gold)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.product{background:var(--panel);border:1px solid #29251e;transition:.25s;overflow:hidden}
+.product:hover{transform:translateY(-5px);border-color:#8c6d35}
+.product-art{height:210px;display:flex;align-items:center;justify-content:center;position:relative;background:radial-gradient(ellipse at 50% 65%,#49371b,#19150f 58%,#111)}
+.product-art:before{content:"";width:75px;height:125px;border:1px solid #b18b48;border-radius:10px 10px 15px 15px;background:linear-gradient(90deg,#17130d,#6c4d1d,#17130d);box-shadow:0 15px 30px #000;position:absolute}
+.product-art:after{content:"";width:30px;height:25px;position:absolute;top:37px;background:linear-gradient(90deg,#30230e,#c29b4f,#30230e);border:1px solid #c9a45c;border-radius:3px 3px 0 0}
+.mini-label{position:absolute;z-index:2;top:112px;border-top:1px solid #c9a45c;border-bottom:1px solid #c9a45c;padding:5px 4px;color:#e5c986;font:9px Georgia;letter-spacing:1px;direction:ltr}
+.product-info{padding:15px}
+.product-info h3{margin:0 0 4px;font-size:15px}
+.product-info p{margin:0;color:var(--muted);font-size:11px;min-height:36px}
+.product-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:13px}
+.price{color:var(--gold2);font-weight:bold;font-size:17px}
+.price small{font-size:10px;color:#aaa;font-weight:normal}
+.add{background:transparent;border:1px solid #806536;color:var(--gold2);padding:7px 11px;cursor:pointer;border-radius:2px;font-size:11px}
+.add:hover{background:var(--gold);color:#111}
+.promise{background:linear-gradient(110deg,#17130d,#211a0e,#12100c);border-top:1px solid #3a2d18;border-bottom:1px solid #3a2d18}
+.promise-grid{max-width:1180px;margin:auto;padding:28px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.promise strong{display:block;color:var(--gold2);font-size:14px}.promise span{font-size:11px;color:#aaa}
+.about{text-align:center;max-width:720px;margin:auto}.about p{color:#b5aea2;font-size:14px}
+footer{border-top:1px solid var(--line);padding:35px 22px;text-align:center;color:#9e9688;font-size:12px}
+footer .brand{display:inline-block;margin-bottom:10px}
+.overlay{display:none;position:fixed;inset:0;background:#000b;z-index:40}.overlay.show{display:block}
+.drawer{position:fixed;z-index:41;top:0;bottom:0;left:0;width:min(430px,100%);background:#101010;border-right:1px solid var(--line);padding:22px;transform:translateX(-105%);transition:.25s;overflow:auto}
+.drawer.show{transform:translateX(0)}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}
+.close{background:none;border:0;color:#eee;font-size:25px;cursor:pointer}
+.cart-items{padding:12px 0}.cart-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29251e;padding:12px 0;gap:10px}
+.cart-row small{display:block;color:#aaa}.qty{display:flex;align-items:center;gap:8px}.qty button{background:#282117;color:#e6c987;border:1px solid #574324;width:25px;height:25px;cursor:pointer}
+.total{display:flex;justify-content:space-between;color:var(--gold2);font-size:18px;padding:16px 0;border-top:1px solid var(--line)}
+.checkout label{display:block;color:#cfc6b7;font-size:12px;margin:10px 0 4px}
+.checkout input,.checkout textarea{width:100%;background:#1a1a1a;border:1px solid #393329;color:white;padding:11px;border-radius:2px;outline:none}
+.checkout input:focus,.checkout textarea:focus{border-color:var(--gold)}
+.checkout .btn{width:100%;margin-top:14px}
+.note{font-size:10px;color:#938b7e;margin-top:8px}
+.empty{text-align:center;color:#aaa;padding:25px}
+.wa-float{position:fixed;bottom:18px;right:18px;z-index:25;background:#1c9b58;color:white;border-radius:50px;padding:11px 16px;font-size:12px;box-shadow:0 5px 22px #0008}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{height:330px;grid-row:1}.hero-copy{text-align:center}.hero-copy p{margin:auto}.hero-actions{justify-content:center}nav{display:none}.products{grid-template-columns:repeat(2,1fr)}.product-art{height:175px}.promise-grid{grid-template-columns:1fr;gap:16px}}
+@media(max-width:420px){.products{gap:9px}.product-info{padding:11px}.product-art{height:150px}.product-art:before{transform:scale(.83)}.product-art:after{top:26px}.mini-label{top:94px}.brand{font-size:21px}.cart-btn{padding:8px 11px}}
+</style>
+</head>
+<body>
+<div class="topbar">EL ALAOUI — أناقة عطرك تبدأ من هنا | الطلب عبر واتساب</div>
+<header><div class="nav">
+<a class="brand" href="#">EL ALAOUI<small>PARFUMS</small></a>
+<nav><a href="#home">الرئيسية</a><a href="#shop">تسوق العطور</a><a href="#about">من نحن</a><a href="#contact">اتصل بنا</a></nav>
+<button class="cart-btn" onclick="openCart()">السلة (<span id="cartCount">0</span>)</button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="hero-copy">
+<div class="eyebrow">THE ART OF FRAGRANCE</div>
+<h1>EL <span>ALAOUI</span></h1>
+<h2 style="font-family:Tahoma;font-size:22px;margin:0;color:#e8d9b9">عطر يعبّر عن شخصيتك</h2>
+<p>اكتشف روائح مختارة بعناية، بلمسة من الفخامة والأناقة. اختَر عطرك المفضل واطلبه بسهولة من هاتفك.</p>
+<div class="hero-actions"><a class="btn" href="#shop">اكتشف المجموعة</a><a class="btn-outline" href="#about">قصتنا</a></div>
+</div>
+<div class="hero-art"><div class="bottle"><div class="bottle-label">EL ALAOUI<br><span style="font:8px Tahoma;letter-spacing:2px">PARFUMS</span></div></div><div class="hero-caption">A SCENT TO REMEMBER</div></div>
+</section>
+<div class="promise"><div class="promise-grid">
+<div><strong>جودة وأناقة</strong><span>روائح مختارة بعناية</span></div>
+<div><strong>طلب سهل وسريع</strong><span>تأكيد الطلب عبر واتساب</span></div>
+<div><strong>توصيل داخل المغرب</strong><span>تفاصيل التوصيل عند تأكيد الطلب</span></div>
+</div></div>
+<section class="section" id="shop">
+<div class="section-head"><div class="eyebrow">OUR COLLECTION</div><h2>اكتشف عطورنا</h2><p>اختَر الرائحة التي تناسب أسلوبك</p></div>
+<div class="filters">
+<button class="filter active" onclick="filterProducts('all',this)">الكل</button>
+<button class="filter" onclick="filterProducts('men',this)">رجالي</button>
+<button class="filter" onclick="filterProducts('women',this)">نسائي</button>
+<button class="filter" onclick="filterProducts('unisex',this)">للجنسين</button>
+</div>
+<div class="products" id="products"></div>
+</section>
+<section class="section" id="about"><div class="about"><div class="eyebrow">ABOUT EL ALAOUI</div><h2>الفخامة في كل رشة</h2><p>EL ALAOUI علامة تهتم بعالم العطور والروائح. هدفنا أن نقرّب إليك تجربة عطرية أنيقة، مع اختيار سهل وطلب مباشر وخدمة قريبة منك.</p></div></section>
+</main>
+<footer id="contact"><a class="brand" href="#">EL ALAOUI<small>PARFUMS</small></a><div>للطلب والاستفسار: <a href="https://wa.me/212623322193" style="color:#d9b96f">واتساب 06 23 32 21 93</a></div><p>© <span id="year"></span> EL ALAOUI. جميع الحقوق محفوظة.</p></footer>
+<a class="wa-float" href="https://wa.me/212623322193?text=السلام%20عليكم،%20بغيت%20معلومات%20على%20عطور%20EL%20ALAOUI" target="_blank" rel="noopener">واتساب</a>
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer">
+<div class="drawer-head"><strong style="color:var(--gold2)">سلة المشتريات</strong><button class="close" onclick="closeCart()">×</button></div>
+<div class="cart-items" id="cartItems"></div>
+<div class="total"><span>المجموع</span><strong id="total">0 درهم</strong></div>
+<div class="checkout">
+<h3 style="font-size:15px;color:var(--gold2)">معلومات التوصيل</h3>
+<label for="customer">الاسم الكامل</label><input id="customer" autocomplete="name" placeholder="الاسم الكامل">
+<label for="phone">رقم الهاتف</label><input id="phone" type="tel" autocomplete="tel" placeholder="06XXXXXXXX">
+<label for="city">المدينة</label><input id="city" placeholder="مثال: الدار البيضاء">
+<label for="address">العنوان</label><textarea id="address" rows="2" placeholder="الحي، الشارع، رقم المنزل..."></textarea>
+<button class="btn" onclick="sendOrder()">تأكيد الطلب عبر واتساب</button>
+<div class="note">سيتم إرسال تفاصيل طلبك إلى واتساب المتجر. تكلفة التوصيل تُؤكَّد حسب المدينة.</div>
+</div>
+</aside>
+<script>
+const WHATSAPP='212623322193';
+const products=[
+{id:1,name:'Aventus Style',desc:'رائحة رجالية منعشة وأنيقة',cat:'men',price:40},
+{id:2,name:'Ultra Male Style',desc:'طابع رجالي دافئ وجذاب',cat:'men',price:40},
+{id:3,name:'One Million Style',desc:'رائحة قوية بطابع فاخر',cat:'men',price:40},
+{id:4,name:'Lacoste Style',desc:'انتعاش يومي وبساطة أنيقة',cat:'men',price:40},
+{id:5,name:'Versace Style',desc:'أناقة عصرية ورائحة مميزة',cat:'men',price:40},
+{id:6,name:'Azzaro Style',desc:'لمسة دافئة وجذابة',cat:'men',price:40},
+{id:7,name:'Erba Pura Style',desc:'رائحة فاكهية غنية',cat:'unisex',price:40},
+{id:8,name:'Khamrah Style',desc:'نفحات حلوة ودافئة',cat:'unisex',price:40},
+{id:9,name:'Libre Style',desc:'رائحة نسائية أنيقة وجريئة',cat:'women',price:40},
+{id:10,name:'Good Girl Style',desc:'نفحات أنثوية دافئة وجذابة',cat:'women',price:40},
+{id:11,name:'La Vie Belle Style',desc:'رائحة ناعمة وحلوة',cat:'women',price:40}
+];
+let cart=[];
+const labels={men:'رجالي',women:'نسائي',unisex:'للجنسين'};
+function renderProducts(list=products){document.getElementById('products').innerHTML=list.map(p=>`<article class="product"><div class="product-art"><div class="mini-label">EL ALAOUI</div></div><div class="product-info"><h3>${p.name}</h3><p>${p.desc} · ${labels[p.cat]}</p><div class="product-bottom"><div class="price">${p.price} <small>درهم / 30ml</small></div><button class="add" onclick="addToCart(${p.id})">أضف للسلة +</button></div></div></article>`).join('')}
+function filterProducts(cat,btn){document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderProducts(cat==='all'?products:products.filter(p=>p.cat===cat))}
+function addToCart(id){const item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});updateCart();openCart()}
+function updateCart(){document.getElementById('cartCount').textContent=cart.reduce((s,x)=>s+x.qty,0);document.getElementById('cartItems').innerHTML=cart.length?cart.map(x=>{const p=products.find(y=>y.id===x.id);return `<div class="cart-row"><div><strong>${p.name}</strong><small>${p.price} درهم · 30ml</small></div><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><span>${x.qty}</span><button onclick="changeQty(${p.id},1)">+</button></div></div>`}).join(''):'<div class="empty">السلة فارغة حالياً</div>';document.getElementById('total').textContent=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0)+' درهم'}
+function changeQty(id,d){const x=cart.find(y=>y.id===id);if(!x)return;x.qty+=d;if(x.qty<=0)cart=cart.filter(y=>y.id!==id);updateCart()}
+function openCart(){document.getElementById('drawer').classList.add('show');document.getElementById('overlay').classList.add('show')}
+function closeCart(){document.getElementById('drawer').classList.remove('show');document.getElementById('overlay').classList.remove('show')}
+function sendOrder(){if(!cart.length){alert('السلة فارغة. أضف عطراً أولاً.');return}const name=document.getElementById('customer').value.trim(),phone=document.getElementById('phone').value.trim(),city=document.getElementById('city').value.trim(),address=document.getElementById('address').value.trim();if(!name||!phone||!city||!address){alert('يرجى ملء جميع معلومات التوصيل.');return}const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return `- ${p.name} (30ml) × ${x.qty} = ${p.price*x.qty} درهم`}).join('\n');const total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);const msg=`السلام عليكم EL ALAOUI، بغيت نأكد هاد الطلب:\n${lines}\nالمجموع: ${total} درهم (بدون التوصيل)\n\nالاسم: ${name}\nالهاتف: ${phone}\nالمدينة: ${city}\nالعنوان: ${address}\n\nالمرجو تأكيد الطلب وثمن التوصيل.`;window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`,'_blank')}
+document.getElementById('year').textContent=new Date().getFullYear();renderProducts();updateCart();
+</script>
+</body></html>
